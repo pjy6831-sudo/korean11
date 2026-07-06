@@ -1,0 +1,6 @@
+{
+  "name": "동백꽃 이어쓰기 AI 조력자",
+  "description": "중학교 2학년 국어 수업에서 소설 <동백꽃> 이어쓰기를 할 때, 학습자가 입력한 아이디어를 분석하여 창의적인 질문 3가지와 관련 키워드 5~7가지를 제안하는 아이디어 확장 웹앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

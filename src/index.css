@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Gamja+Flower&family=Gowun+Batang:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Gowun Batang", serif;
+  --font-accent: "Gamja Flower", cursive;
+}
+
+/* Custom scrollbar to match the cute yellow/orange aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fefbeb;
+}
+::-webkit-scrollbar-thumb {
+  background: #fef08a;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #fde047;
+}
+
+body {
+  background-color: #fffbeb;
+  color: #1e293b;
+}
